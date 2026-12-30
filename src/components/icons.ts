@@ -1,0 +1,20 @@
+/** Each icon from its own file: importing from "lucide-react-native" itself loads all of them at every start. */
+export type { LucideIcon } from "lucide-react-native";
+export { default as Calculator } from "lucide-react-native/icons/calculator";
+export { default as CalendarDays } from "lucide-react-native/icons/calendar-days";
+export { default as ChevronLeft } from "lucide-react-native/icons/chevron-left";
+export { default as ChevronRight } from "lucide-react-native/icons/chevron-right";
+export { default as CircleAlert } from "lucide-react-native/icons/circle-alert";
+export { default as History } from "lucide-react-native/icons/history";
+export { default as House } from "lucide-react-native/icons/house";
+export { default as Minus } from "lucide-react-native/icons/minus";
+export { default as Plus } from "lucide-react-native/icons/plus";
+export { default as Trash2 } from "lucide-react-native/icons/trash-2";
+export { default as TrendingDown } from "lucide-react-native/icons/trending-down";
+export { default as TrendingUp } from "lucide-react-native/icons/trending-up";
+export { default as Zap } from "lucide-react-native/icons/zap";
+export { default as Receipt } from "lucide-react-native/icons/receipt";
+export { default as Save } from "lucide-react-native/icons/save";
+export { default as Undo2 } from "lucide-react-native/icons/undo-2";
+export { default as Upload } from "lucide-react-native/icons/upload";
+export { default as FlaskConical } from "lucide-react-native/icons/flask-conical";

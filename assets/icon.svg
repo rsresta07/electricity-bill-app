@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- A bolt: amber flame 500 with steel blue 950 from src/palette.ts. Every PNG in assets/images is made from this. -->
+  <rect id="background" width="1024" height="1024" fill="oklch(82.53% 0.171 80.01)"/>
+  <path id="bolt" transform="translate(512 512) scale(27) translate(-12.5 -12)" d="M13 2 4 14h7l-1 8 9-12h-7z" fill="oklch(18.05% 0.023 240.97)" stroke="oklch(18.05% 0.023 240.97)" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

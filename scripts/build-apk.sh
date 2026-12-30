@@ -9,7 +9,7 @@ export ANDROID_HOME="${ANDROID_HOME:-$HOME/Android/Sdk}"
 # Phones install a new APK over the old one, and keep the data, only when both are signed with the same key.
 # So a build without that key stops here, before anyone gets an APK that can't update the app they have.
 # This is the key's public fingerprint, not a secret. Paste it here once, after "npm run signing-key". "TEST_KEY=1" builds with the public test key instead.
-release_key=""
+release_key="BB:72:50:CD:1E:C5:7B:8D:F0:E9:08:93:83:F5:7F:66:9C:61:97:87:79:A7:C3:20:4D:85:D7:F4:55:8E:A0:79"
 keys="${SIGNING_DIR:-$HOME/.electricity-bill-signing}"
 if [ -z "${TEST_KEY:-}" ]; then
   if [ ! -e "$keys/release.jks" ]; then
